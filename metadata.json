@@ -1,0 +1,6 @@
+{
+  "name": "Community Finance",
+  "description": "Offline-first daily-wage, household, and community money tool with Bad-Day Cover, safe-to-spend, wages owed ledger, and lender check in English, Kannada, and Hindi.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
